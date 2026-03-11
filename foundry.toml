@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+cache = true
+evm_version = "paris"
+solc = "0.8.28"
+gas_reports = ["*"]
+
+[profile.default.coverage]
+report = ["lcov"]
+
+[rpc_endpoints]
+sepolia = "${RPC_URL_SEPOLIA}"
